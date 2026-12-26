@@ -20,23 +20,40 @@ check <- function(x) {
   }
 }
 
-read_csv <- function(x) {
-  lns <- readLines(x, n = 1000)
-  ln_no <- grep("\\*/", lns)
-  tmp <- utils::read.csv(x, header = FALSE, sep = "\t",
-                  skip = ln_no + 1, stringsAsFactors = FALSE)
-  nn <- strsplit(lns[ln_no + 1], "\t")[[1]]
-  stats::setNames(tmp, nn)
+read_pg_header <- function(x) {
+  con <- file(x, open = "rt")
+  on.exit(close(con))
+  chunks <- list()
+  repeat {
+    lines <- readLines(con, n = 1000)
+    if (!length(lines)) stop("Missing end of the data description", call. = FALSE)
+    end <- match("*/", trimws(lines))
+    if (!is.na(end)) break
+    chunks[[length(chunks) + 1L]] <- lines
+  }
+
+  # The column names may start in the next block.
+  columns <- if (end == length(lines)) readLines(con, n = 1) else lines[end + 1L]
+  if (!length(columns) || !nzchar(columns)) {
+    stop("Missing column names", call. = FALSE)
+  }
+  chunks[[length(chunks) + 1L]] <- lines[seq_len(end - 1L)]
+  description <- unlist(chunks, use.names = FALSE)
+  list(metadata = description[-1], columns = strsplit(columns, "\t")[[1]],
+       skip = length(description) + 2L)
 }
 
-read_meta <- function(x) {
-  # return NA if not a .txt file
+read_csv <- function(x, header = read_pg_header(x)) {
+  tmp <- utils::read.csv(x, header = FALSE, sep = "\t",
+                  skip = header$skip, stringsAsFactors = FALSE)
+  stats::setNames(tmp, header$columns)
+}
+
+read_meta <- function(x, header = read_pg_header(x)) {
+  # return an empty list if not a .txt file
   if (!grepl("\\.txt", x)) return(list())
 
-  lns <- readLines(x, n = 1000)
-  ln_no <- grep("\\*/", lns)
-  all_lns <- seq_len(ln_no)
-  txt <- lns[all_lns[-c(1, length(all_lns))]]
+  txt <- header$metadata
   starts <- grep(":\\\t", txt)
   ext <- list()
   for (i in seq_along(starts)) {

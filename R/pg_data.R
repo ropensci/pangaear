@@ -161,20 +161,21 @@ process_pg <- function(x, doi, citation) {
         data = NA
       )
     } else {
+      ext <- strsplit(basename(file), "\\.")[[1]][2]
+      header <- if (identical(ext, "txt")) read_pg_header(file)
       list(
         parent_doi = doi,
         doi = m,
         citation = citation,
         url = paste0("https://doi.org/", m),
         path = file,
-        metadata = read_meta(file),
+        metadata = read_meta(file, header),
         data = {
-          ext <- strsplit(basename(file), "\\.")[[1]][2]
           switch(
             ext,
             zip = utils::unzip(file, list = TRUE),
             txt = {
-              dat <- read_csv(file)
+              dat <- read_csv(file, header)
               tibble::as_tibble(dat, .name_repair = "minimal")
             },
             png = "png; read with png::readPNG()"
