@@ -26,6 +26,14 @@ test_that("pg_search works and stuff, and stuff and things, also, it works", {
   expect_is(ff, "tbl_df")
 })
 
+test_that("missing search fields keep their column types", {
+  result <- parse_res(list(html = "<div></div>"))
+  expect_identical(result$size, NA_real_)
+  expect_identical(result$size_measure, NA_character_)
+  expect_identical(result$citation, NA_character_)
+  expect_identical(result$supplement_to, NA_character_)
+})
+
 test_that("pg_search paging works", {
   vcr::use_cassette("pg_search_pagination", {
     res1 <- pg_search(query = "florisphaera", count = 10)

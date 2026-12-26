@@ -124,8 +124,8 @@ parse_res <- function(x) {
     citation = citation,
     supplement_to = supp
   )
-  lis[vapply(lis, length, 1) == 0] <- NA
-  lis
+  # Preserve column types even when every result omits the same field.
+  lapply(lis, function(value) if (length(value)) value else value[1])
 }
 
 check_if <- function(x, cls) {

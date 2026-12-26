@@ -1,0 +1,114 @@
+# Synthetic landing pages and small files for pg_data().
+# The DOIs and child order follow the original cassettes.
+http_interactions:
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.807580
+  response:
+    status: 200
+    headers:
+      content-type: text/html;charset=utf-8
+    body:
+      string: |
+        <meta name="DC.format" content="text/tab-separated-values">
+        <meta name="description" content="Test dataset">
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.807580?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: text/tab-separated-values; charset=UTF-8
+    body:
+      string: "/* DATA DESCRIPTION:\nCitation:\tTest data\nCoverage:\tExample\nParameters:\tDepth * m\n\tTemperature * deg C\nLicense:\tCC0\n*/\nDepth\tTemperature\n1\t12.5\n2\t12.0\n"
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.860500
+  response:
+    status: 200
+    headers:
+      content-type: text/html;charset=utf-8
+    body:
+      string: |
+        <meta name="DC.format" content="application/zip">
+        <meta name="description" content="Test dataset">
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.860500?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: application/zip
+    body:
+      base64_string: UEsDBBQAAAAAAAAAIVDvnkswBwAAAAcAAAALAAAAZXhhbXBsZS50eHRzYW1wbGUKUEsBAhQDFAAAAAAAAAAhUO+eSzAHAAAABwAAAAsAAAAAAAAAAAAAAIABAAAAAGV4YW1wbGUudHh0UEsFBgAAAAABAAEAOQAAADAAAAAAAA==
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825428
+  response:
+    status: 200
+    headers:
+      content-type: text/html;charset=utf-8
+    body:
+      string: |
+        <meta name="DC.format" content="5 datasets">
+        <meta name="description" content="Test dataset">
+        <a rel="follow" href="https://doi.pangaea.de/10.1594/PANGAEA.825427"><strong>Dataset</strong></a>
+        <a rel="follow" href="https://doi.pangaea.de/10.1594/PANGAEA.825423"><strong>Dataset</strong></a>
+        <a rel="follow" href="https://doi.pangaea.de/10.1594/PANGAEA.825424"><strong>Dataset</strong></a>
+        <a rel="follow" href="https://doi.pangaea.de/10.1594/PANGAEA.825425"><strong>Dataset</strong></a>
+        <a rel="follow" href="https://doi.pangaea.de/10.1594/PANGAEA.825426"><strong>Dataset</strong></a>
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825427?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: image/png
+    body:
+      base64_string: iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAAAAABX3VL4AAAADklEQVQImWNg+M/wnwEABgAB/3ix/MwAAAAASUVORK5CYII=
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825423?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: text/tab-separated-values;charset=UTF-8
+    body:
+      string: "/* DATA DESCRIPTION:\nCitation:\tExample\n*/\nDepth\tTemperature\n1\t12\n"
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825424?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: text/tab-separated-values;charset=UTF-8
+    body:
+      string: "/* DATA DESCRIPTION:\nCitation:\tExample\n*/\nDepth\tTemperature\n1\t12\n"
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825425?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: text/tab-separated-values;charset=UTF-8
+    body:
+      string: "/* DATA DESCRIPTION:\nCitation:\tExample\n*/\nDepth\tTemperature\n1\t12\n"
+  recorded_at: 2026-12-26 16:18:53
+- request:
+    method: GET
+    uri: https://doi.pangaea.de/10.1594/PANGAEA.825426?format=textfile
+  response:
+    status: 200
+    headers:
+      content-type: text/tab-separated-values;charset=UTF-8
+    body:
+      string: "/* DATA DESCRIPTION:\nCitation:\tExample\n*/\nDepth\tTemperature\n1\t12\n"
+  recorded_at: 2026-12-26 16:18:53
