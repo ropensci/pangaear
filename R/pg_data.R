@@ -17,6 +17,9 @@
 #' the first 10 columns or so; for a zip file we list the files in the zip
 #' (but leave it up to the user to dig unzip and get files from the zip file);
 #' for png files, we point the user to read the file in with [png::readPNG()]
+#' For tabular files with event metadata, `metadata$event_labels` gives the
+#' event names in header order, including any alternate labels in parentheses.
+#' The original `metadata$events` field is unchanged.
 #' @author Naupaka Zimmerman, Scott Chamberlain
 #' @references <https://www.pangaea.de>
 #' @details Data files are stored in an operating system appropriate location.

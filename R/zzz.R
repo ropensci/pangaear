@@ -53,9 +53,17 @@ read_meta <- function(x) {
     ext[[i]] <- txt[gt]
   }
   ext2 <- list()
+  event_labels <- NULL
   for (i in seq_along(ext)) {
     sp <- strsplit(ext[[i]], "\\\t")
     nm <- tolower(gsub("\\s", "_", gsub(":|\\(|\\)", "", sp[[1]][1])))
+    if (nm == "events") {
+      # Keep the line boundaries. Comments can wrap or contain semicolons.
+      lines <- sub("^[^\t]*\t", "", ext[[i]])
+      starts_event <- seq_along(lines) == 1L | grepl(" \\* [^*]+: ", lines)
+      labels <- sub(" \\* .*", "", lines[starts_event])
+      event_labels <- sub(" \\(URI: .*\\)$", "", labels)
+    }
     if (length(sp) > 1) {
       tmp <- unlist(c(sp[[1]][-1], sp[-1]))
       tmp <- tmp[nzchar(tmp)]
@@ -82,6 +90,7 @@ read_meta <- function(x) {
       strw(strsplit(w, "\\*")[[1]])
     })
   }
+  ext2$event_labels <- event_labels
   return(ext2)
 }
 

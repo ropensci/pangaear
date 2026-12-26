@@ -25,6 +25,9 @@ Data object depends on what kind of file it is. For tabular data, we print
 the first 10 columns or so; for a zip file we list the files in the zip
 (but leave it up to the user to dig unzip and get files from the zip file);
 for png files, we point the user to read the file in with \code{\link[png:readPNG]{png::readPNG()}}
+For tabular files with event metadata, \code{metadata$event_labels} gives the
+event names in header order, including any alternate labels in parentheses.
+The original \code{metadata$events} field is unchanged.
 }
 \description{
 Grabs data as a dataframe or list of dataframes from a Pangaea data
