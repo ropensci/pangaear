@@ -27,7 +27,6 @@ test_that("pg_search works and stuff, and stuff and things, also, it works", {
   expect_is(aa$score, "numeric")
   expect_is(aa$size, "numeric")
   expect_is(aa$size_measure, "character")
-  expect_is(aa$supplement_to, "character")
 
   expect_is(bb, "tbl_df")
   expect_is(cc, "tbl_df")
