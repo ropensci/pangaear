@@ -75,13 +75,17 @@
 pg_data <- function(doi, overwrite = TRUE, mssgs = TRUE, ...) {
   dois <- check_many(doi)
   citation <- attr(dois, "citation")
-  if (mssgs) message("Downloading ", length(dois), " datasets from ", doi)
+  if (mssgs) {
+    message("Downloading ", length(dois), " datasets from ", doi)
+  }
   invisible(lapply(dois, function(x) {
-    if ( !is_pangaea(pg_cache$cache_path_get(), x) ) {
+    if (!is_pangaea(pg_cache$cache_path_get(), x)) {
       pang_GET(url = paste0(base(), x), doi = x, overwrite, ...)
     }
   }))
-  if (mssgs) message("Processing ", length(dois), " files")
+  if (mssgs) {
+    message("Processing ", length(dois), " files")
+  }
   out <- process_pg(dois, doi, citation)
   lapply(out, structure, class = "pangaea")
 }
@@ -97,26 +101,31 @@ print.pangaea <- function(x, ...) {
   print(x$data)
 }
 
-pang_GET <- function(url, doi, overwrite, ...){
+pang_GET <- function(url, doi, overwrite, ...) {
   bpath <- pg_cache$cache_path_get()
   dir.create(bpath, showWarnings = FALSE, recursive = TRUE)
 
-  cli <- crul::HttpClient$new(url = url,
-    opts = list(followlocation = TRUE, ...))
+  cli <- crul::HttpClient$new(
+    url = url,
+    opts = list(followlocation = TRUE, ...)
+  )
   res <- cli$get(query = list(format = "textfile"))
   res$raise_for_status()
 
   # remove spaces in content type header, if present
   # so we can keep the below code the same
-  res$response_headers$`content-type` <- 
+  res$response_headers$`content-type` <-
     gsub("\\s", "", res$response_headers$`content-type`)
 
   # if login required, stop with just metadata
   if (grepl("text/html", res$response_headers$`content-type`)) {
     if (
-      grepl("Log in",
-            xml2::xml_text(
-              xml2::xml_find_first(xml2::read_html(res$parse("UTF-8")), "//title")))
+      grepl(
+        "Log in",
+        xml2::xml_text(
+          xml2::xml_find_first(xml2::read_html(res$parse("UTF-8")), "//title")
+        )
+      )
     ) {
       warning("Log in required, skipping file download", call. = FALSE)
       return()
@@ -134,7 +143,10 @@ pang_GET <- function(url, doi, overwrite, ...){
   )
   switch(
     res$response_headers$`content-type`,
-    `image/png` = png::writePNG(png::readPNG(res$content), file.path(bpath, fname)),
+    `image/png` = png::writePNG(
+      png::readPNG(res$content),
+      file.path(bpath, fname)
+    ),
     `text/tab-separated-values;charset=UTF-8` = {
       writeLines(res$parse("UTF-8"), file.path(bpath, fname))
     },
@@ -148,8 +160,11 @@ pang_GET <- function(url, doi, overwrite, ...){
 
 process_pg <- function(x, doi, citation) {
   lapply(x, function(m) {
-    file <- list.files(pg_cache$cache_path_get(), pattern = gsub("/|\\.", "_", m),
-                       full.names = TRUE)
+    file <- list.files(
+      pg_cache$cache_path_get(),
+      pattern = gsub("/|\\.", "_", m),
+      full.names = TRUE
+    )
     if (length(file) == 0) {
       list(
         parent_doi = doi,
@@ -185,9 +200,11 @@ process_pg <- function(x, doi, citation) {
   })
 }
 
-is_pangaea <- function(x, doi){
+is_pangaea <- function(x, doi) {
   lf <- list.files(x)
-  if ( identical(lf, character(0)) ) { FALSE } else {
+  if (identical(lf, character(0))) {
+    FALSE
+  } else {
     doipaths <- unname(vapply(lf, function(z) strsplit(z, "\\.")[[1]][1], ""))
     any(strsplit(rdoi(doi), "\\.")[[1]][1] %in% doipaths)
   }
@@ -199,9 +216,13 @@ check_many <- function(x) {
   res <- crul::HttpClient$new(url = fix_doi(x))$get()
   txt <- xml2::read_html(res$parse("UTF-8"))
   dc_format <- xml2::xml_attr(
-    xml2::xml_find_first(txt, "//meta[@name=\"DC.format\"]"), "content")
+    xml2::xml_find_first(txt, "//meta[@name=\"DC.format\"]"),
+    "content"
+  )
   cit <- xml2::xml_attr(
-    xml2::xml_find_first(txt, "//meta[@name=\"description\"]"), "content")
+    xml2::xml_find_first(txt, "//meta[@name=\"description\"]"),
+    "content"
+  )
   attr(x, "citation") <- cit
 
   if (grepl("zip", dc_format) && !grepl("datasets", dc_format)) {
@@ -214,17 +235,17 @@ check_many <- function(x) {
         txt,
         ".//a[@rel=\"follow\"]"
       )
-    )) == 0
+    )) ==
+      0
   ) {
     return(x)
   } else {
     # many datasets
     tmp <- gsub(
-      "https://doi.pangaea.de/", "",
+      "https://doi.pangaea.de/",
+      "",
       xml2::xml_attr(
-        xml2::xml_find_all(txt,
-          ".//a[@rel=\"follow\"]"
-        ),
+        xml2::xml_find_all(txt, ".//a[@rel=\"follow\"]"),
         "href"
       )
     )
@@ -239,8 +260,11 @@ fix_doi <- function(x) {
   } else {
     # make sure doi is cleaned up before making a url
     if (!grepl("^10.1594", x)) {
-      stop(x, " not of right form, expecting a DOI, see pg_data help file",
-           call. = FALSE)
+      stop(
+        x,
+        " not of right form, expecting a DOI, see pg_data help file",
+        call. = FALSE
+      )
     }
     paste0(base(), x)
   }

@@ -6,7 +6,7 @@ pg_cache_clear <- function(...) {
   .Defunct(msg = "defunct, see pg_cache$delete() and pg_cache$delete_all()")
 }
 
-#' cache list 
+#' cache list
 #' @export
 #' @rdname pg_cache_list-defunct
 #' @param ... ignored

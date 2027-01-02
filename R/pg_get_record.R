@@ -25,7 +25,12 @@
 #' # pg_get_record(identifier = "oai:pangaea.de:doi:10.1594/PANGAEA.11111",
 #' #   prefix="adfadf")
 #' }
-pg_get_record <- function(identifier, prefix = "oai_dc", as = "df", ...){
-  oai::get_records(ids = identifier, prefix = prefix, url = baseoai(),
-                   as = as, ...)
+pg_get_record <- function(identifier, prefix = "oai_dc", as = "df", ...) {
+  oai::get_records(
+    ids = identifier,
+    prefix = prefix,
+    url = baseoai(),
+    as = as,
+    ...
+  )
 }

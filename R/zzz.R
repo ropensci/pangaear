@@ -15,23 +15,31 @@ pluck <- function(x, name, type) {
 
 check <- function(x) {
   if (is.character(x)) {
-    if ( grepl("does not exist|unknown", x))
+    if (grepl("does not exist|unknown", x)) {
       stop(x, call. = FALSE)
+    }
   }
 }
 
 read_csv <- function(x) {
   lns <- readLines(x, n = 1000)
   ln_no <- grep("\\*/", lns)
-  tmp <- utils::read.csv(x, header = FALSE, sep = "\t",
-                  skip = ln_no + 1, stringsAsFactors = FALSE)
+  tmp <- utils::read.csv(
+    x,
+    header = FALSE,
+    sep = "\t",
+    skip = ln_no + 1,
+    stringsAsFactors = FALSE
+  )
   nn <- strsplit(lns[ln_no + 1], "\t")[[1]]
   stats::setNames(tmp, nn)
 }
 
 read_meta <- function(x) {
   # return NA if not a .txt file
-  if (!grepl("\\.txt", x)) return(list())
+  if (!grepl("\\.txt", x)) {
+    return(list())
+  }
 
   lns <- readLines(x, n = 1000)
   ln_no <- grep("\\*/", lns)
@@ -63,11 +71,15 @@ read_meta <- function(x) {
     } else {
       dat <- sp[[1]][-1]
       if (nm == "events") {
-        dat <- sapply(strsplit(dat, "\\s\\*\\s")[[1]], function(z) {
-          zz <- strsplit(z, ":\\s")[[1]]
-          zz <- gsub("^\\s|\\s$", "", zz)
-          as.list(stats::setNames(zz[2], zz[1]))
-        }, USE.NAMES = FALSE)
+        dat <- sapply(
+          strsplit(dat, "\\s\\*\\s")[[1]],
+          function(z) {
+            zz <- strsplit(z, ":\\s")[[1]]
+            zz <- gsub("^\\s|\\s$", "", zz)
+            as.list(stats::setNames(zz[2], zz[1]))
+          },
+          USE.NAMES = FALSE
+        )
         dat <- list(dat)
       }
     }
@@ -98,9 +110,10 @@ cn <- function(x) {
     if ("warning" %in% class(tryx)) {
       stop(name, " should be a numeric or integer class value", call. = FALSE)
     }
-    if (!is.numeric(tryx) | is.na(tryx))
+    if (!is.numeric(tryx) | is.na(tryx)) {
       stop(name, " should be a numeric or integer class value", call. = FALSE)
-    return( format(x, digits = 22, scientific = FALSE) )
+    }
+    return(format(x, digits = 22, scientific = FALSE))
   } else {
     NULL
   }

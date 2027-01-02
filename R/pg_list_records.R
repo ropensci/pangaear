@@ -42,8 +42,23 @@
 #' #   until=Sys.Date())
 #' }
 
-pg_list_records <- function(prefix = "oai_dc", from = NULL, until = NULL,
-                            set = NULL, token = NULL, as = "df", ...) {
-  oai::list_records(url = baseoai(), prefix = prefix, from = from,
-                    until = until, set = set, token = token, as = as, ...)
+pg_list_records <- function(
+  prefix = "oai_dc",
+  from = NULL,
+  until = NULL,
+  set = NULL,
+  token = NULL,
+  as = "df",
+  ...
+) {
+  oai::list_records(
+    url = baseoai(),
+    prefix = prefix,
+    from = from,
+    until = until,
+    set = set,
+    token = token,
+    as = as,
+    ...
+  )
 }

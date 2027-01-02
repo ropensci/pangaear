@@ -66,12 +66,25 @@
 #' pg_search_es(query = 'water', sort = "minElevation:desc")
 #' }
 
-pg_search_es <- function(query = NULL, size = 10, from = NULL, source = NULL,
-  df=NULL, analyzer=NULL, default_operator=NULL, explain=NULL, sort=NULL,
-  track_scores=NULL, timeout=NULL, terminate_after=NULL,
-  search_type=NULL, lowercase_expanded_terms=NULL, analyze_wildcard=NULL,
-  version=FALSE, ...) {
-
+pg_search_es <- function(
+  query = NULL,
+  size = 10,
+  from = NULL,
+  source = NULL,
+  df = NULL,
+  analyzer = NULL,
+  default_operator = NULL,
+  explain = NULL,
+  sort = NULL,
+  track_scores = NULL,
+  timeout = NULL,
+  terminate_after = NULL,
+  search_type = NULL,
+  lowercase_expanded_terms = NULL,
+  analyze_wildcard = NULL,
+  version = FALSE,
+  ...
+) {
   check_if(size, c("numeric", "integer"))
   check_if(from, c("numeric", "integer"))
   check_if(source, "character")
@@ -89,13 +102,22 @@ pg_search_es <- function(query = NULL, size = 10, from = NULL, source = NULL,
 
   args <- pgc(
     list(
-      q = query, size = size, from = from, `_source` = cl(source),
-      df = df, analyzer = analyzer, default_operator = default_operator,
-      explain = explain, sort = cl(sort), track_scores = track_scores,
-      timeout = cn(timeout), terminate_after = cn(terminate_after),
+      q = query,
+      size = size,
+      from = from,
+      `_source` = cl(source),
+      df = df,
+      analyzer = analyzer,
+      default_operator = default_operator,
+      explain = explain,
+      sort = cl(sort),
+      track_scores = track_scores,
+      timeout = cn(timeout),
+      terminate_after = cn(terminate_after),
       search_type = search_type,
       lowercase_expanded_terms = lowercase_expanded_terms,
-      analyze_wildcard = analyze_wildcard, version = as_log(version)
+      analyze_wildcard = analyze_wildcard,
+      version = as_log(version)
     )
   )
 

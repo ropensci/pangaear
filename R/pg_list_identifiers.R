@@ -27,9 +27,23 @@
 #' )
 #' }
 
-pg_list_identifiers <- function(prefix = "oai_dc", from = NULL, until = NULL,
-                                set = NULL, token = NULL, as = "df", ...) {
-
-  oai::list_identifiers(url = baseoai(), prefix = prefix, from = from,
-                        until = until, set = set, token = token, as = as, ...)
+pg_list_identifiers <- function(
+  prefix = "oai_dc",
+  from = NULL,
+  until = NULL,
+  set = NULL,
+  token = NULL,
+  as = "df",
+  ...
+) {
+  oai::list_identifiers(
+    url = baseoai(),
+    prefix = prefix,
+    from = from,
+    until = until,
+    set = set,
+    token = token,
+    as = as,
+    ...
+  )
 }

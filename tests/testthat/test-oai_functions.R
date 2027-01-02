@@ -38,7 +38,7 @@ test_that("pg_list_metadata_formats() works", {
   expect_true(any(grepl("oai_dc", aa$metadataPrefix)))
 })
 
-# pretty sure this is commented out because dates screw up testing, 
+# pretty sure this is commented out because dates screw up testing,
 #    including with vcr
 # test_that("pg_list_identifiers() works", {
 #   skip_on_cran()
@@ -52,7 +52,9 @@ test_that("pg_list_metadata_formats() works", {
 
 test_that("pg_get_record() works", {
   vcr::use_cassette("pg_get_record", {
-    aa <- pg_get_record(identifier = "oai:pangaea.de:doi:10.1594/PANGAEA.788382")
+    aa <- pg_get_record(
+      identifier = "oai:pangaea.de:doi:10.1594/PANGAEA.788382"
+    )
   })
 
   expect_is(aa, "list")
@@ -66,13 +68,12 @@ test_that("pg_get_record() works", {
 test_that("fails well", {
   skip_on_cran()
 
-  expect_error(pg_list_sets(as = "adsff"), "not in acceptable",
-    class = "error")
-  expect_error(pg_list_records(prefix = "adsfadf"), "unknown",
-    class = "error")
-  expect_error(pg_list_identifiers(from = 3), "badArgument",
-    class = "error")
-  expect_error(pg_get_record(identifier = 4444),
+  expect_error(pg_list_sets(as = "adsff"), "not in acceptable", class = "error")
+  expect_error(pg_list_records(prefix = "adsfadf"), "unknown", class = "error")
+  expect_error(pg_list_identifiers(from = 3), "badArgument", class = "error")
+  expect_error(
+    pg_get_record(identifier = 4444),
     "Identifier is not a valid OAI",
-    class = "error")
+    class = "error"
+  )
 })

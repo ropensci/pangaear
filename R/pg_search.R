@@ -17,14 +17,14 @@
 #' "2014-10-28"
 #' @param ... Curl options passed on to [crul::verb-GET]
 #' @return tibble/data.frame with the structure:
-#' 
+#'
 #' - score: match score, higher is a better match
 #' - doi: the DOI for the data package
 #' - size: size number
 #' - size_measure: size measure, one of "data points" or "datasets"
 #' - citation: citation for the data package
 #' - supplement_to: citation for what the data package is a supplement to
-#' 
+#'
 #' @details This is a thin wrapper around the GUI search interface on the page
 #' <https://www.pangaea.de>. Everything you can do there, you can do here.
 #' @seealso [pg_search_es()]
@@ -60,25 +60,44 @@
 #' pg_search(query='citation:Archer', verbose = TRUE)
 #' }
 
-pg_search <- function(query, count = 10, offset = 0, topic = NULL, bbox = NULL,
-                      mindate = NULL, maxdate = NULL, ...) {
+pg_search <- function(
+  query,
+  count = 10,
+  offset = 0,
+  topic = NULL,
+  bbox = NULL,
+  mindate = NULL,
+  maxdate = NULL,
+  ...
+) {
   calls <- names(sapply(match.call(), deparse))[-1]
   calls_vec <- "env" %in% calls
   if (any(calls_vec)) {
-    stop("'env' has been removed, use topic instead and see ?pg_search",
-         call. = FALSE)
+    stop(
+      "'env' has been removed, use topic instead and see ?pg_search",
+      call. = FALSE
+    )
   }
 
   check_if(count, c("numeric", "integer"))
   check_if(topic, "character")
   check_if(mindate, "character")
   check_if(maxdate, "character")
-  args <- pgc(list(t = topic, count = count, offset = offset, q = query,
-                   mindate = mindate, maxdate = maxdate))
-  if (!is.null(bbox)) args <- c(
-    args, as.list(stats::setNames(bbox,
-                                  c('minlon', 'minlat', 'maxlon', 'maxlat'))))
-  
+  args <- pgc(list(
+    t = topic,
+    count = count,
+    offset = offset,
+    q = query,
+    mindate = mindate,
+    maxdate = maxdate
+  ))
+  if (!is.null(bbox)) {
+    args <- c(
+      args,
+      as.list(stats::setNames(bbox, c('minlon', 'minlat', 'maxlon', 'maxlat')))
+    )
+  }
+
   cli <- crul::HttpClient$new(url = sbase())
   res <- cli$get(query = args, ...)
   res$raise_for_status()
@@ -105,18 +124,30 @@ parse_res <- function(x) {
     xml_find_first(
       xml_parent(
         xml_find_all(
-          tab, ".//td[contains(.,'Supplement')]")), './/td[@class="content"]'))
+          tab,
+          ".//td[contains(.,'Supplement')]"
+        )
+      ),
+      './/td[@class="content"]'
+    )
+  )
   size <- strextract(
     xml_text(
       xml_find_all(
         xml_parent(
           xml_find_all(
             tab,
-            ".//td[contains(.,'Size')]")),
-        './/td[@class="content"]')), ".+")
+            ".//td[contains(.,'Size')]"
+          )
+        ),
+        './/td[@class="content"]'
+      )
+    ),
+    ".+"
+  )
   size_val <- strextract(size, "[0-9]+")
   size_val2 <- tryCatch(as.numeric(size_val), warning = function(w) w)
-  size_val <- if (inherits(size_val2, "warning"))  size_val else size_val2
+  size_val <- if (inherits(size_val2, "warning")) size_val else size_val2
   meas <- strextract(size, "[A-Za-z].+")
   lis <- list(
     size = size_val,
@@ -131,8 +162,12 @@ parse_res <- function(x) {
 check_if <- function(x, cls) {
   if (!is.null(x)) {
     if (!class(x) %in% cls) {
-      stop(substitute(x), " must be of class: ", paste0(cls, collapse = ", "),
-           call. = FALSE)
+      stop(
+        substitute(x),
+        " must be of class: ",
+        paste0(cls, collapse = ", "),
+        call. = FALSE
+      )
     }
   }
 }
