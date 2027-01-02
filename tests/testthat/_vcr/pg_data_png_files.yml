@@ -6,15 +6,16 @@ http_interactions:
     status: 200
     headers:
       status: 'HTTP/2 200 '
-      server: nginx/1.29.0
-      date: Thu, 24 Jul 2025 03:41:50 GMT
+      server: nginx/1.31.11
+      date: Sat, 02 Jan 2027 06:52:20 GMT
       content-type: text/html;charset=utf-8
-      x-powered-by: Jetty(12.0.23)
+      content-length: '8415'
+      x-powered-by: Jetty(12.1.16)
       vary: Origin, Cookie, Authorization, Accept, Accept-Encoding
-      set-cookie: pansessid=84a74f86d4b02c7d7a4c30c7734d07dd; Path=/; Domain=.pangaea.de;
+      set-cookie: pansessid=8507c001b094071d502b7602935d87e4; Path=/; Domain=.pangaea.de;
         Secure; HttpOnly; SameSite=Lax
       cache-control: public
-      x-cid: 84a74f86d4b02c7d7a4c30c7734d07dd
+      x-cid: 8507c001b094071d502b7602935d87e4
       content-encoding: gzip
       link: <https://doi.org/10.1594/PANGAEA.825428>;rel="cite-as", <https://doi.pangaea.de/10.1594/PANGAEA.825428?format=metadata_panmd>;rel="describedby";type="application/vnd.pangaea.metadata+xml",
         <https://doi.pangaea.de/10.1594/PANGAEA.825428?format=metadata_jsonld>;rel="describedby";type="application/ld+json",
@@ -38,12 +39,12 @@ http_interactions:
       string: "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\n<meta charset=\"UTF-8\">\r\n<meta
         name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1,
         maximum-scale=1, user-scalable=no\">\r\n<link rel=\"stylesheet\" href=\"//fonts.googleapis.com/css?family=Open+Sans:400,600,400italic,700,700italic,600italic,300,300italic,800,800italic\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/css/bootstrap.min.css\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/css/pangaea.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/css/bootstrap.min.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/css/pangaea.css\">\n<link
         rel=\"stylesheet\" href=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css\">\n<!--[if
         lte IE 9]>\r\n<style>#topics-pulldown-wrapper label:after { display:none;
-        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\">\r\n<link
-        rel=\"icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\"
+        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\">\r\n<link
+        rel=\"icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\"
         type=\"image/vnd.microsoft.icon\">\r\n<link rel=\"image_src\" type=\"image/png\"
         href=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<meta
         property=\"og:image\" content=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<script
@@ -51,9 +52,9 @@ http_interactions:
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.0/jquery.matchHeight-min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.appear/0.4.1/jquery.appear.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/js/datacombo-min.js\"></script>\n<title>Kharanzhevskaya,
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/js/datacombo-min.js\"></script>\n<title>Kharanzhevskaya,
         YA (2014): Mire water balance within the River Klyuch basin, Western Siberia</title>\n<meta
         name=\"title\" content=\"Mire water balance within the River Klyuch basin,
         Western Siberia\" />\n<meta name=\"author\" content=\"Kharanzhevskaya, Yulia
@@ -100,7 +101,7 @@ http_interactions:
         rel=\"type\" href=\"https://schema.org/Dataset\">\n<link rel=\"type\" href=\"https://schema.org/AboutPage\">\n<link
         rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.825428?format=linkset\"
         type=\"application/linkset\">\n<link rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.825428?format=linkset_json\"
-        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@context\":\"http://schema.org/\",\"@id\":\"https://doi.org/10.1594/PANGAEA.825428\",\"@type\":\"Dataset\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.825428\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.825428\",\"creator\":{\"@type\":\"Person\",\"name\":\"Yulia
+        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@type\":\"Dataset\",\"@context\":{\"@language\":\"en\",\"@vocab\":\"https://schema.org/\",\"column\":\"cr:column\",\"conformsTo\":\"dct:conformsTo\",\"cr\":\"http://mlcommons.org/croissant/\",\"dataType\":{\"@id\":\"cr:dataType\",\"@type\":\"@vocab\"},\"dct\":\"http://purl.org/dc/terms/\",\"extract\":\"cr:extract\",\"field\":\"cr:field\",\"fileProperty\":\"cr:fileProperty\",\"fileObject\":\"cr:fileObject\",\"format\":\"cr:format\",\"includes\":\"cr:includes\",\"recordSet\":\"cr:recordSet\",\"sc\":\"https://schema.org/\",\"separator\":\"cr:separator\",\"source\":\"cr:source\",\"transform\":\"cr:transform\"},\"conformsTo\":\"http://mlcommons.org/croissant/1.0\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.825428\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.825428\",\"creator\":{\"@type\":\"Person\",\"name\":\"Yulia
         Alexsandrovna Kharanzhevskaya\",\"familyName\":\"Kharanzhevskaya\",\"givenName\":\"Yulia
         Alexsandrovna\",\"email\":\"kharan@yandex.ru\"},\"name\":\"Mire water balance
         within the River Klyuch basin, Western Siberia\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PANGAEA\",\"disambiguatingDescription\":\"Data
@@ -149,7 +150,7 @@ http_interactions:
         Alexsandrovna\",\"email\":\"kharan@yandex.ru\"},\"name\":\"Estimation of peculiarities
         and long-term dynamics of mire water balance in Western Siberia\",\"datePublished\":\"2014\",\"pagination\":\"13
         pp\",\"sourceOrganization\":{\"@type\":\"Organization\",\"name\":\"Siberian
-        Research Institute of Agriculture and Peat\"}}},\"spatialCoverage\":{\"@type\":\"Place\",\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":56.97183999999999,\"longitude\":82.62192000000003}},\"temporalCoverage\":\"1970-10-15T00:00:00/2010-11-15T00:00:00\",\"size\":{\"@type\":\"QuantitativeValue\",\"value\":5.0,\"unitText\":\"datasets\"},\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":\"DataDownload\",\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.825428?format\\u003dzip\",\"encodingFormat\":\"application/zip\"}]}</script>\n<script
+        Research Institute of Agriculture and Peat\"}}},\"spatialCoverage\":{\"@type\":\"Place\",\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":56.97183999999999,\"longitude\":82.62192000000003}},\"temporalCoverage\":\"1970-10-15T00:00:00/2010-11-15T00:00:00\",\"size\":{\"@type\":\"QuantitativeValue\",\"value\":5.0,\"unitText\":\"datasets\"},\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":[\"cr:FileObject\",\"DataDownload\"],\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.825428?format\\u003dzip\",\"encodingFormat\":\"application/zip\"}]}</script>\n<script
         type=\"text/javascript\">/*<![CDATA[*/\r\nvar _paq=window._paq=window._paq||[];(function(){\r\nvar
         u=\"https://analytics.pangaea.de/\";_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setCookieDomain','pangaea.de']);_paq.push(['setDomains',['pangaea.de','www.pangaea.de','doi.pangaea.de']]);_paq.push(['setSiteId',1]);\r\n_paq.push(['enableLinkTracking']);_paq.push(['setDownloadClasses',['dl-link']]);_paq.push(['setDownloadExtensions',[]]);_paq.push(['setIgnoreClasses',['notrack']]);_paq.push(['trackPageView']);\r\nvar
         d=document,g=d.createElement('script'),s=d.getElementsByTagName('script')[0];g.async=true;g.src=u+'matomo.js';s.parentNode.insertBefore(g,s);\r\n})();\r\n/*]]>*/</script>\r\n</head>\r\n<body
@@ -168,7 +169,7 @@ http_interactions:
         \       \r\n        <div id=\"header-logo-block\" class=\"header-block col-lg-3
         col-md-4 col-sm-4 col-xs-8\">\r\n          <div id=\"pangaea-logo\">\r\n            <a
         title=\"PANGAEA home\" href=\"//www.pangaea.de/\" class=\"home-link\"><img
-        src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/layout-images/pangaea-logo.png\"
+        src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/layout-images/pangaea-logo.png\"
         alt=\"PANGAEA home\"></a>\r\n          </div>\r\n        </div>\r\n        \r\n
         \       <div id=\"header-mid-block\" class=\"header-block col-lg-12 col-md-9
         col-sm-20 col-xs-16\">\r\n          <div id=\"pangaea-logo-headline\">\r\n
@@ -212,16 +213,16 @@ http_interactions:
         Klyuch basin, Western Siberia [dataset publication series]. <em>PANGAEA</em>,
         <a id=\"citation-doi-link\" rel=\"nofollow bookmark\" href=\"https://doi.org/10.1594/PANGAEA.825428\"
         data-pubstatus=\"4\" class=\"text-linkwrap popover-link doi-link\">https://doi.org/10.1594/PANGAEA.825428</a>,<hr
-        class=\"spacer\" aria-hidden=\"true\" />\n<em>Supplement to:</em> Kharanzhevskaya,
-        YA (2014): Estimation of peculiarities and long-term dynamics of mire water
-        balance in Western Siberia. <em>Siberian Research Institute of Agriculture
-        and Peat</em>, 13 pp</h1>\n<p class=\"howtocite\"><small><span class=\"glyphicon
-        glyphicon-bullhorn\" aria-hidden=\"true\"></span> <strong>Always quote citation
-        above when using data!</strong> You can download the citation in several formats
-        below.</small></p>\n<p class=\"data-maintenance-dates\"><small><span class=\"glyphicon
-        glyphicon-calendar\" aria-hidden=\"true\"></span> <span title=\"Published:
-        2014-01-07T08:23:05\"><strong>Published:</strong> 2014-01-07</span> • <span
-        title=\"DOI registered: 2014-02-04T03:04:59\"><strong>DOI registered:</strong>
+        class=\"spacer\" aria-hidden=\"true\" />\n<em>Supplement to:</em> <strong>Kharanzhevskaya,
+        YA (2014):</strong> Estimation of peculiarities and long-term dynamics of
+        mire water balance in Western Siberia. <em>Siberian Research Institute of
+        Agriculture and Peat</em>, 13 pp</h1>\n<p class=\"howtocite\"><small><span
+        class=\"glyphicon glyphicon-bullhorn\" aria-hidden=\"true\"></span> <strong>Always
+        quote citation above when using data!</strong> You can download the citation
+        in several formats below.</small></p>\n<p class=\"data-maintenance-dates\"><small><span
+        class=\"glyphicon glyphicon-calendar\" aria-hidden=\"true\"></span> <span
+        title=\"Published: 2014-01-07T08:23:05\"><strong>Published:</strong> 2014-01-07</span>
+        • <span title=\"DOI registered: 2014-02-04T03:04:59\"><strong>DOI registered:</strong>
         2014-02-04</span></small></p>\n<p class=\"data-buttons\"><a rel=\"nofollow
         describedby\" title=\"Export citation to Reference Manager, EndNote, ProCite\"
         href=\"?format=citation_ris\" class=\"actionbuttonlink\"><span class=\"actionbutton\">RIS
@@ -426,13 +427,13 @@ http_interactions:
         \             PANGAEA is certified by\r\n            </div>\r\n            \r\n
         \           <div>\r\n              <a href=\"//www.worlddatasystem.org/\"
         target=\"_blank\" title=\"World Data System\">\r\n                <img class=\"col-lg-6
-        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wds-block.png\"
+        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wds-block.png\"
         alt=\"World Data System\">\r\n              </a>\r\n              <a href=\"//www.wmo.int/\"
         target=\"_blank\" title=\"World Meteorological Organization\">\r\n                <img
-        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wmo-block.png\"
+        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wmo-block.png\"
         alt=\"World Meteorological Organization\">\r\n              </a>\r\n              <a
         href=\"//www.coretrustseal.org/\" target=\"_blank\" title=\"CoreTrustSeal\">\r\n
-        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-coretrustseal-block.png\"
+        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-coretrustseal-block.png\"
         alt=\"CoreTrustSeal\">\r\n              </a>\r\n            </div>\r\n          </div>\r\n
         \       </div>\r\n                \r\n        <div id=\"footer-menu-area\"
         class=\"col-lg-24 col-md-24 col-sm-24 col-xs-24\">\r\n          <div class=\"blindspalte
@@ -451,5 +452,5 @@ http_interactions:
         \               </li>\r\n              </ul>\r\n            </nav>\r\n            <div
         class=\"clearfix\"></div>\r\n          </div>\r\n        </div>\r\n      </div>\r\n
         \   </footer>\r\n  </div>\r\n</div>\r\n</body>\n</html>\n"
-  recorded_at: 2025-07-24 03:41:50
-recorded_with: VCR-vcr/2.0.0
+  recorded_at: 2027-01-02 06:52:20
+recorded_with: VCR-vcr/2.1.1.91

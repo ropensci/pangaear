@@ -5,11 +5,11 @@ http_interactions:
   response:
     status: 200
     headers:
-      server: nginx/1.29.0
-      date: Thu, 24 Jul 2025 03:41:48 GMT
+      server: nginx/1.31.11
+      date: Sat, 02 Jan 2027 06:52:17 GMT
       content-type: text/xml;charset=utf-8
-      content-length: '1883'
-      x-powered-by: Jetty(12.0.23)
+      content-length: '1885'
+      x-powered-by: Jetty(12.1.16)
       vary: Origin, Accept-Encoding
       content-encoding: deflate
       alt-svc: h3=":443"; ma=2592000
@@ -19,8 +19,8 @@ http_interactions:
     body:
       string: '<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl"
         href="oai2.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
-        http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><responseDate>2025-07-24T03:41:48Z</responseDate><request
-        verb="GetRecord" metadataPrefix="oai_dc" identifier="oai:pangaea.de:doi:10.1594/PANGAEA.788382">https://ws.pangaea.de/oai/provider</request><GetRecord><record><header><identifier>oai:pangaea.de:doi:10.1594/PANGAEA.788382</identifier><datestamp>2024-07-19T19:51:50Z</datestamp><setSpec>citable</setSpec><setSpec>supplement</setSpec><setSpec>topicChemistry</setSpec><setSpec>topicLithosphere</setSpec></header><metadata><oai_dc:dc
+        http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><responseDate>2027-01-02T06:52:17Z</responseDate><request
+        verb="GetRecord" metadataPrefix="oai_dc" identifier="oai:pangaea.de:doi:10.1594/PANGAEA.788382">https://ws.pangaea.de/oai/provider</request><GetRecord><record><header><identifier>oai:pangaea.de:doi:10.1594/PANGAEA.788382</identifier><datestamp>2026-06-17T13:19:29Z</datestamp><setSpec>citable</setSpec><setSpec>supplement</setSpec><setSpec>topicChemistry</setSpec><setSpec>topicLithosphere</setSpec></header><metadata><oai_dc:dc
         xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
         http://www.openarchives.org/OAI/2.0/oai_dc.xsd"><dc:title>Trace metals in
@@ -60,5 +60,5 @@ http_interactions:
         9.833000 * WEST-BOUND LONGITUDE: -111.400000 * NORTH-BOUND LATITUDE: 37.840000
         * EAST-BOUND LONGITUDE: -31.516667</dc:coverage><dc:subject>Archive of Ocean
         Data; ARCOD</dc:subject></oai_dc:dc></metadata></record></GetRecord></OAI-PMH>'
-  recorded_at: 2025-07-24 03:41:48
-recorded_with: VCR-vcr/2.0.0
+  recorded_at: 2027-01-02 06:52:18
+recorded_with: VCR-vcr/2.1.1.91

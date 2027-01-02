@@ -5,11 +5,11 @@ http_interactions:
   response:
     status: 200
     headers:
-      server: nginx/1.29.0
-      date: Thu, 24 Jul 2025 03:41:51 GMT
+      server: nginx/1.31.11
+      date: Sat, 02 Jan 2027 06:52:21 GMT
       content-type: text/xml;charset=utf-8
-      content-length: '597'
-      x-powered-by: Jetty(12.0.23)
+      content-length: '596'
+      x-powered-by: Jetty(12.1.16)
       vary: Origin, Accept-Encoding
       content-encoding: deflate
       alt-svc: h3=":443"; ma=2592000
@@ -18,7 +18,7 @@ http_interactions:
       x-frame-options: SAMEORIGIN
     body:
       string: |-
-        <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="oai2.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><responseDate>2025-07-24T03:41:51Z</responseDate><request verb="Identify">https://ws.pangaea.de/oai/provider</request><Identify xmlns="http://www.openarchives.org/OAI/2.0/">
+        <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="oai2.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><responseDate>2027-01-02T06:52:21Z</responseDate><request verb="Identify">https://ws.pangaea.de/oai/provider</request><Identify xmlns="http://www.openarchives.org/OAI/2.0/">
         <repositoryName>PANGAEA - Data Publisher for Earth &amp; Environmental Science</repositoryName>
         <baseURL>https://ws.pangaea.de/oai/provider</baseURL>
         <protocolVersion>2.0</protocolVersion>
@@ -37,5 +37,5 @@ http_interactions:
         </oai-identifier>
         </description>
         </Identify></OAI-PMH>
-  recorded_at: 2025-07-24 03:41:51
-recorded_with: VCR-vcr/2.0.0
+  recorded_at: 2027-01-02 06:52:21
+recorded_with: VCR-vcr/2.1.1.91

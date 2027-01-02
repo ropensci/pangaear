@@ -6,15 +6,16 @@ http_interactions:
     status: 200
     headers:
       status: 'HTTP/2 200 '
-      server: nginx/1.29.0
-      date: Thu, 24 Jul 2025 03:41:50 GMT
+      server: nginx/1.31.11
+      date: Sat, 02 Jan 2027 06:52:20 GMT
       content-type: text/html;charset=utf-8
-      x-powered-by: Jetty(12.0.23)
+      content-length: '13517'
+      x-powered-by: Jetty(12.1.16)
       vary: Origin, Cookie, Authorization, Accept, Accept-Encoding
-      set-cookie: pansessid=62dee1bcaee73e47b8127d3e17d368b0; Path=/; Domain=.pangaea.de;
+      set-cookie: pansessid=b041340e5cad0ca99058a70195fd8279; Path=/; Domain=.pangaea.de;
         Secure; HttpOnly; SameSite=Lax
       cache-control: public
-      x-cid: 62dee1bcaee73e47b8127d3e17d368b0
+      x-cid: b041340e5cad0ca99058a70195fd8279
       content-encoding: gzip
       link: <https://doi.org/10.1594/PANGAEA.807580>;rel="cite-as", <https://doi.pangaea.de/10.1594/PANGAEA.807580?format=metadata_panmd>;rel="describedby";type="application/vnd.pangaea.metadata+xml",
         <https://doi.pangaea.de/10.1594/PANGAEA.807580?format=metadata_jsonld>;rel="describedby";type="application/ld+json",
@@ -40,12 +41,12 @@ http_interactions:
       string: "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\n<meta charset=\"UTF-8\">\r\n<meta
         name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1,
         maximum-scale=1, user-scalable=no\">\r\n<link rel=\"stylesheet\" href=\"//fonts.googleapis.com/css?family=Open+Sans:400,600,400italic,700,700italic,600italic,300,300italic,800,800italic\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/css/bootstrap.min.css\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/css/pangaea.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/css/bootstrap.min.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/css/pangaea.css\">\n<link
         rel=\"stylesheet\" href=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css\">\n<!--[if
         lte IE 9]>\r\n<style>#topics-pulldown-wrapper label:after { display:none;
-        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\">\r\n<link
-        rel=\"icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\"
+        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\">\r\n<link
+        rel=\"icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\"
         type=\"image/vnd.microsoft.icon\">\r\n<link rel=\"image_src\" type=\"image/png\"
         href=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<meta
         property=\"og:image\" content=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<script
@@ -53,9 +54,9 @@ http_interactions:
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.0/jquery.matchHeight-min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.appear/0.4.1/jquery.appear.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/js/datacombo-min.js\"></script>\n<title>Schiebel,
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/js/datacombo-min.js\"></script>\n<title>Schiebel,
         R et al. (2001): Physical oceanography during METEOR cruise M36/6</title>\n<meta
         name=\"title\" content=\"Physical oceanography during METEOR cruise M36/6\"
         />\n<meta name=\"author\" content=\"Schiebel, Ralf; Waniek, Joanna J; Bork,
@@ -114,7 +115,7 @@ http_interactions:
         href=\"https://schema.org/Dataset\">\n<link rel=\"type\" href=\"https://schema.org/AboutPage\">\n<link
         rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format=linkset\"
         type=\"application/linkset\">\n<link rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format=linkset_json\"
-        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@context\":\"http://schema.org/\",\"@id\":\"https://doi.org/10.1594/PANGAEA.807580\",\"@type\":\"Dataset\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.807580\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580\",\"creator\":[{\"@id\":\"https://orcid.org/0000-0002-6252-7647\",\"@type\":\"Person\",\"name\":\"Ralf
+        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@type\":\"Dataset\",\"@context\":{\"@language\":\"en\",\"@vocab\":\"https://schema.org/\",\"column\":\"cr:column\",\"conformsTo\":\"dct:conformsTo\",\"cr\":\"http://mlcommons.org/croissant/\",\"dataType\":{\"@id\":\"cr:dataType\",\"@type\":\"@vocab\"},\"dct\":\"http://purl.org/dc/terms/\",\"extract\":\"cr:extract\",\"field\":\"cr:field\",\"fileProperty\":\"cr:fileProperty\",\"fileObject\":\"cr:fileObject\",\"format\":\"cr:format\",\"includes\":\"cr:includes\",\"recordSet\":\"cr:recordSet\",\"sc\":\"https://schema.org/\",\"separator\":\"cr:separator\",\"source\":\"cr:source\",\"transform\":\"cr:transform\"},\"conformsTo\":\"http://mlcommons.org/croissant/1.0\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.807580\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580\",\"creator\":[{\"@id\":\"https://orcid.org/0000-0002-6252-7647\",\"@type\":\"Person\",\"name\":\"Ralf
         Schiebel\",\"familyName\":\"Schiebel\",\"givenName\":\"Ralf\",\"identifier\":\"https://orcid.org/0000-0002-6252-7647\",\"email\":\"ralf.schiebel@mpic.de\"},{\"@id\":\"https://orcid.org/0000-0003-3724-073X\",\"@type\":\"Person\",\"name\":\"Joanna
         J Waniek\",\"familyName\":\"Waniek\",\"givenName\":\"Joanna J\",\"identifier\":\"https://orcid.org/0000-0003-3724-073X\",\"url\":\"http://www.io-warnemuende.de/homepages/waniek/\",\"email\":\"joanna.waniek@io-warnemuende.de\"},{\"@type\":\"Person\",\"name\":\"Matthias
         Bork\",\"familyName\":\"Bork\",\"givenName\":\"Matthias\"},{\"@type\":\"Person\",\"name\":\"Christoph
@@ -149,10 +150,10 @@ http_interactions:
         from conductivity\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":{\"@id\":\"urn:obo:pato:term:0085001\",\"@type\":\"DefinedTerm\",\"identifier\":\"urn:obo:pato:term:0085001\",\"name\":\"salinity\",\"url\":\"http://purl.obolibrary.org/obo/PATO_0085001\"}}},{\"@type\":\"PropertyValue\",\"name\":\"Temperature,
         water, potential\",\"unitText\":\"°C\",\"measurementTechnique\":\"Calculated\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":[{\"@id\":\"http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature\",\"@type\":\"DefinedTerm\",\"identifier\":\"http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature\",\"name\":\"Temperature\",\"alternateName\":\"Θ\",\"url\":\"http://dbpedia.org/resource/Temperature\"},{\"@id\":\"http://purl.obolibrary.org/obo/CHEBI_15377\",\"@type\":\"DefinedTerm\",\"identifier\":\"http://purl.obolibrary.org/obo/CHEBI_15377\",\"name\":\"water\",\"url\":\"http://purl.obolibrary.org/obo/CHEBI_15377\"}]}},{\"@type\":\"PropertyValue\",\"name\":\"Density,
         sigma-theta (0)\",\"unitText\":\"kg/m**3\",\"measurementTechnique\":\"Calculated\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":{\"@id\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"@type\":\"DefinedTerm\",\"identifier\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"name\":\"Density\",\"url\":\"http://dbpedia.org/resource/Density\"}}},{\"@type\":\"PropertyValue\",\"name\":\"Density,
-        sigma, in situ\",\"unitText\":\"kg/m**3\",\"measurementTechnique\":\"Calculated\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":[{\"@id\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"@type\":\"DefinedTerm\",\"identifier\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"name\":\"Density\",\"url\":\"http://dbpedia.org/resource/Density\"},{\"@id\":\"urn:lsid:marinespecies.org:taxname:602655\",\"@type\":\"DefinedTerm\",\"identifier\":\"urn:lsid:marinespecies.org:taxname:602655\",\"name\":\"Sigma\",\"url\":\"https://www.marinespecies.org/aphia.php?p\\u003dtaxdetails\\u0026id\\u003d602655\"}]}},{\"@type\":\"PropertyValue\",\"name\":\"Conductivity\",\"unitText\":\"mS/cm\",\"url\":\"https://en.wikipedia.org/wiki/Electrical_conductivity\",\"measurementTechnique\":\"CTD,
+        sigma, in situ\",\"unitText\":\"kg/m**3\",\"measurementTechnique\":\"Calculated\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":{\"@id\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"@type\":\"DefinedTerm\",\"identifier\":\"http://qudt.org/1.1/vocab/quantity#Density\",\"name\":\"Density\",\"url\":\"http://dbpedia.org/resource/Density\"}}},{\"@type\":\"PropertyValue\",\"name\":\"Conductivity\",\"unitText\":\"mS/cm\",\"url\":\"https://en.wikipedia.org/wiki/Electrical_conductivity\",\"measurementTechnique\":\"CTD,
         Neil Brown, Mark III B\",\"subjectOf\":{\"@type\":\"DefinedTermSet\",\"hasDefinedTerm\":[{\"@id\":\"urn:obo:pato:term:0001585\",\"@type\":\"DefinedTerm\",\"identifier\":\"urn:obo:pato:term:0001585\",\"name\":\"conductivity\",\"url\":\"http://purl.obolibrary.org/obo/PATO_0001585\"},{\"@type\":\"DefinedTerm\",\"name\":\"CTD
         \\u0026 XBT\"},{\"@id\":\"SDN:L22::TOOL0002\",\"@type\":\"DefinedTerm\",\"identifier\":\"SDN:L22::TOOL0002\",\"name\":\"Neil
-        Brown MK3 CTD\",\"url\":\"http://vocab.nerc.ac.uk/collection/L22/current/TOOL0002/\"}]}}],\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":\"DataDownload\",\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format\\u003dtextfile\",\"encodingFormat\":\"text/tab-separated-values\"},{\"@type\":\"DataDownload\",\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format\\u003dhtml\",\"encodingFormat\":\"text/html\"}]}</script>\n<script
+        Brown MK3 CTD\",\"url\":\"http://vocab.nerc.ac.uk/collection/L22/current/TOOL0002/\"}]}}],\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":[\"cr:FileObject\",\"DataDownload\"],\"@id\":\"data_matrix.tab\",\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format\\u003dtextfile\",\"encodingFormat\":\"text/tab-separated-values\"},{\"@type\":[\"cr:FileObject\",\"DataDownload\"],\"contentUrl\":\"https://doi.pangaea.de/10.1594/PANGAEA.807580?format\\u003dhtml\",\"encodingFormat\":\"text/html\"}]}</script>\n<script
         type=\"text/javascript\">/*<![CDATA[*/\r\nvar _paq=window._paq=window._paq||[];(function(){\r\nvar
         u=\"https://analytics.pangaea.de/\";_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setCookieDomain','pangaea.de']);_paq.push(['setDomains',['pangaea.de','www.pangaea.de','doi.pangaea.de']]);_paq.push(['setSiteId',1]);\r\n_paq.push(['enableLinkTracking']);_paq.push(['setDownloadClasses',['dl-link']]);_paq.push(['setDownloadExtensions',[]]);_paq.push(['setIgnoreClasses',['notrack']]);_paq.push(['trackPageView']);\r\nvar
         d=document,g=d.createElement('script'),s=d.getElementsByTagName('script')[0];g.async=true;g.src=u+'matomo.js';s.parentNode.insertBefore(g,s);\r\n})();\r\n/*]]>*/</script>\r\n</head>\r\n<body
@@ -171,7 +172,7 @@ http_interactions:
         \       \r\n        <div id=\"header-logo-block\" class=\"header-block col-lg-3
         col-md-4 col-sm-4 col-xs-8\">\r\n          <div id=\"pangaea-logo\">\r\n            <a
         title=\"PANGAEA home\" href=\"//www.pangaea.de/\" class=\"home-link\"><img
-        src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/layout-images/pangaea-logo.png\"
+        src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/layout-images/pangaea-logo.png\"
         alt=\"PANGAEA home\"></a>\r\n          </div>\r\n        </div>\r\n        \r\n
         \       <div id=\"header-mid-block\" class=\"header-block col-lg-12 col-md-9
         col-sm-20 col-xs-16\">\r\n          <div id=\"pangaea-logo-headline\">\r\n
@@ -236,10 +237,10 @@ http_interactions:
         <em>PANGAEA</em>, <a id=\"citation-doi-link\" rel=\"nofollow bookmark\" href=\"https://doi.org/10.1594/PANGAEA.807580\"
         data-pubstatus=\"4\" class=\"text-linkwrap popover-link doi-link\">https://doi.org/10.1594/PANGAEA.807580</a>,<hr
         class=\"spacer\" aria-hidden=\"true\" />\n<em><a target=\"_self\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.807587\">In
-        supplement to:</a></em> Schiebel, R et al. (2001): Planktic foraminiferal
-        production stimulated by chlorophyll redistribution and entrainment of nutrients.
-        <em>Deep Sea Research Part I: Oceanographic Research Papers</em>, <strong>48(3)</strong>,
-        721-740, <a class=\"text-linkwrap doi-link\" href=\"https://doi.org/10.1016/S0967-0637(00)00065-0\"
+        supplement to:</a></em> <strong>Schiebel, R et al. (2001):</strong> Planktic
+        foraminiferal production stimulated by chlorophyll redistribution and entrainment
+        of nutrients. <em>Deep Sea Research Part I: Oceanographic Research Papers</em>,
+        <strong>48(3)</strong>, 721-740, <a class=\"text-linkwrap doi-link\" href=\"https://doi.org/10.1016/S0967-0637(00)00065-0\"
         target=\"_blank\">https://doi.org/10.1016/S0967-0637(00)00065-0</a></h1>\n<p
         class=\"howtocite\"><small><span class=\"glyphicon glyphicon-bullhorn\" aria-hidden=\"true\"></span>
         <strong>Always quote citation above when using data!</strong> You can download
@@ -314,27 +315,41 @@ http_interactions:
         class=\"unfarbe\"> * Date/Time Start: </em>1996-10-14T12:24:00<em class=\"unfarbe\">
         * Date/Time End: </em>1996-10-14T13:11:00<em class=\"unfarbe\"> * Elevation:
         </em>-4802.0 <span class=\"unit\">m</span><em class=\"unfarbe\"> * Campaign:
-        </em><span><a target=\"_blank\" href=\"https://doi.org/10.2312/cr_m36\" class=\"popover-link\"
-        data-title=\"&lt;span&gt;Campaign: &lt;a target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;&gt;M36/6&lt;/a&gt;&lt;a
-        class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
+        </em><span><a href=\"//www.pangaea.de/nojs.php\" class=\"popover-link\" data-title=\"&lt;span&gt;Campaign:
+        M36/6&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
         rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
         to 'M36/6'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
-        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:%22M36%2F6%22&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
+        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:label:M36%2F6&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
         data-content=\"&lt;div&gt;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Event
         list:&lt;/strong&gt; &lt;a href=&quot;//www.pangaea.de/expeditions/events/M36%2F6&quot;&gt;Link&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Chief Scientist(s):&lt;/strong&gt;
-        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Cruise
-        Report:&lt;/strong&gt; &lt;a class=&quot;text-linkwrap doi-link&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
-        target=&quot;_blank&quot;&gt;https://doi.org/10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start location:&lt;/strong&gt;
-        Vitoria, Brazil&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End
-        location:&lt;/strong&gt; Viana do Castelo, Portugal&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Responsible:&lt;/strong&gt;
+        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location
+        Start:&lt;/strong&gt; &lt;span&gt;Vitoria, Brazil&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'...&quot;
+        aria-label=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'&quot;
+        href=&quot;//www.pangaea.de/?q=location:%22Vitoria,%20Brazil%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location End:&lt;/strong&gt;
+        &lt;span&gt;Viana do Castelo, Portugal&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Viana do Castelo,
+        Portugal'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
+        to 'Viana do Castelo, Portugal'&quot; href=&quot;//www.pangaea.de/?q=location2:%22Viana%20do%20Castelo,%20Portugal%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Report:&lt;/strong&gt; &lt;a
+        target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
+        class=&quot;text-linkwrap doi-link&quot;&gt;doi:10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Basis:&lt;/strong&gt; &lt;span&gt;&lt;a
+        target=&quot;_blank&quot; href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
+        (1986)&lt;/a&gt;&lt;/span&gt;&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot;
+        target=&quot;_blank&quot; rel=&quot;nofollow&quot; title=&quot;Search PANGAEA
+        for other datasets related to 'Meteor (1986)'...&quot; aria-label=&quot;Search
+        PANGAEA for other datasets related to 'Meteor (1986)'&quot; href=&quot;//www.pangaea.de/?q=basis:%22Meteor%20(1986)%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
         class=\"searchlink glyphicon glyphicon-search\" target=\"_blank\" rel=\"nofollow\"
         title=\"Search PANGAEA for other datasets related to 'M36/6'...\" aria-label=\"Search
-        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:%22M36%2F6%22\"></a><em
+        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:label:M36%2F6\"></a><em
         class=\"unfarbe\"> * Basis: </em><span><a target=\"_blank\" href=\"https://en.wikipedia.org/wiki/RV_Meteor_(1986)\"
         class=\"popover-link\" data-title=\"&lt;span&gt;Basis: &lt;a target=&quot;_blank&quot;
         href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
@@ -390,27 +405,41 @@ http_interactions:
         class=\"unfarbe\"> * Date/Time Start: </em>1996-10-16T09:40:00<em class=\"unfarbe\">
         * Date/Time End: </em>1996-10-16T11:39:00<em class=\"unfarbe\"> * Elevation:
         </em>-4802.0 <span class=\"unit\">m</span><em class=\"unfarbe\"> * Campaign:
-        </em><span><a target=\"_blank\" href=\"https://doi.org/10.2312/cr_m36\" class=\"popover-link\"
-        data-title=\"&lt;span&gt;Campaign: &lt;a target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;&gt;M36/6&lt;/a&gt;&lt;a
-        class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
+        </em><span><a href=\"//www.pangaea.de/nojs.php\" class=\"popover-link\" data-title=\"&lt;span&gt;Campaign:
+        M36/6&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
         rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
         to 'M36/6'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
-        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:%22M36%2F6%22&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
+        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:label:M36%2F6&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
         data-content=\"&lt;div&gt;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Event
         list:&lt;/strong&gt; &lt;a href=&quot;//www.pangaea.de/expeditions/events/M36%2F6&quot;&gt;Link&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Chief Scientist(s):&lt;/strong&gt;
-        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Cruise
-        Report:&lt;/strong&gt; &lt;a class=&quot;text-linkwrap doi-link&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
-        target=&quot;_blank&quot;&gt;https://doi.org/10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start location:&lt;/strong&gt;
-        Vitoria, Brazil&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End
-        location:&lt;/strong&gt; Viana do Castelo, Portugal&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Responsible:&lt;/strong&gt;
+        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location
+        Start:&lt;/strong&gt; &lt;span&gt;Vitoria, Brazil&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'...&quot;
+        aria-label=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'&quot;
+        href=&quot;//www.pangaea.de/?q=location:%22Vitoria,%20Brazil%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location End:&lt;/strong&gt;
+        &lt;span&gt;Viana do Castelo, Portugal&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Viana do Castelo,
+        Portugal'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
+        to 'Viana do Castelo, Portugal'&quot; href=&quot;//www.pangaea.de/?q=location2:%22Viana%20do%20Castelo,%20Portugal%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Report:&lt;/strong&gt; &lt;a
+        target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
+        class=&quot;text-linkwrap doi-link&quot;&gt;doi:10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Basis:&lt;/strong&gt; &lt;span&gt;&lt;a
+        target=&quot;_blank&quot; href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
+        (1986)&lt;/a&gt;&lt;/span&gt;&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot;
+        target=&quot;_blank&quot; rel=&quot;nofollow&quot; title=&quot;Search PANGAEA
+        for other datasets related to 'Meteor (1986)'...&quot; aria-label=&quot;Search
+        PANGAEA for other datasets related to 'Meteor (1986)'&quot; href=&quot;//www.pangaea.de/?q=basis:%22Meteor%20(1986)%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
         class=\"searchlink glyphicon glyphicon-search\" target=\"_blank\" rel=\"nofollow\"
         title=\"Search PANGAEA for other datasets related to 'M36/6'...\" aria-label=\"Search
-        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:%22M36%2F6%22\"></a><em
+        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:label:M36%2F6\"></a><em
         class=\"unfarbe\"> * Basis: </em><span><a target=\"_blank\" href=\"https://en.wikipedia.org/wiki/RV_Meteor_(1986)\"
         class=\"popover-link\" data-title=\"&lt;span&gt;Basis: &lt;a target=&quot;_blank&quot;
         href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
@@ -466,27 +495,41 @@ http_interactions:
         class=\"unfarbe\"> * Date/Time Start: </em>1996-10-19T16:55:00<em class=\"unfarbe\">
         * Date/Time End: </em>1996-10-19T18:48:00<em class=\"unfarbe\"> * Elevation:
         </em>-4802.0 <span class=\"unit\">m</span><em class=\"unfarbe\"> * Campaign:
-        </em><span><a target=\"_blank\" href=\"https://doi.org/10.2312/cr_m36\" class=\"popover-link\"
-        data-title=\"&lt;span&gt;Campaign: &lt;a target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;&gt;M36/6&lt;/a&gt;&lt;a
-        class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
+        </em><span><a href=\"//www.pangaea.de/nojs.php\" class=\"popover-link\" data-title=\"&lt;span&gt;Campaign:
+        M36/6&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
         rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
         to 'M36/6'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
-        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:%22M36%2F6%22&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
+        to 'M36/6'&quot; href=&quot;//www.pangaea.de/?q=campaign:label:M36%2F6&quot;&gt;&lt;/a&gt;&lt;/span&gt;\"
         data-content=\"&lt;div&gt;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Event
         list:&lt;/strong&gt; &lt;a href=&quot;//www.pangaea.de/expeditions/events/M36%2F6&quot;&gt;Link&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Chief Scientist(s):&lt;/strong&gt;
-        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Cruise
-        Report:&lt;/strong&gt; &lt;a class=&quot;text-linkwrap doi-link&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
-        target=&quot;_blank&quot;&gt;https://doi.org/10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Start location:&lt;/strong&gt;
-        Vitoria, Brazil&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;End
-        location:&lt;/strong&gt; Viana do Castelo, Portugal&lt;/div&gt;&#10;&lt;div
-        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Responsible:&lt;/strong&gt;
+        Pfannkuche, Olaf&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        Start:&lt;/strong&gt; 1996-10-09&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Date
+        End:&lt;/strong&gt; 1996-11-04&lt;/div&gt;&#10;&lt;div class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location
+        Start:&lt;/strong&gt; &lt;span&gt;Vitoria, Brazil&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'...&quot;
+        aria-label=&quot;Search PANGAEA for other datasets related to 'Vitoria, Brazil'&quot;
+        href=&quot;//www.pangaea.de/?q=location:%22Vitoria,%20Brazil%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Location End:&lt;/strong&gt;
+        &lt;span&gt;Viana do Castelo, Portugal&lt;/span&gt;&lt;a class=&quot;searchlink
+        glyphicon glyphicon-search&quot; target=&quot;_blank&quot; rel=&quot;nofollow&quot;
+        title=&quot;Search PANGAEA for other datasets related to 'Viana do Castelo,
+        Portugal'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
+        to 'Viana do Castelo, Portugal'&quot; href=&quot;//www.pangaea.de/?q=location2:%22Viana%20do%20Castelo,%20Portugal%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Report:&lt;/strong&gt; &lt;a
+        target=&quot;_blank&quot; href=&quot;https://doi.org/10.2312/cr_m36&quot;
+        class=&quot;text-linkwrap doi-link&quot;&gt;doi:10.2312/cr_m36&lt;/a&gt;&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;BSH ID:&lt;/strong&gt; 19960278&lt;/div&gt;&#10;&lt;div
+        class=&quot;popover-mitem&quot;&gt;&lt;strong&gt;Basis:&lt;/strong&gt; &lt;span&gt;&lt;a
+        target=&quot;_blank&quot; href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
+        (1986)&lt;/a&gt;&lt;/span&gt;&lt;a class=&quot;searchlink glyphicon glyphicon-search&quot;
+        target=&quot;_blank&quot; rel=&quot;nofollow&quot; title=&quot;Search PANGAEA
+        for other datasets related to 'Meteor (1986)'...&quot; aria-label=&quot;Search
+        PANGAEA for other datasets related to 'Meteor (1986)'&quot; href=&quot;//www.pangaea.de/?q=basis:%22Meteor%20(1986)%22&quot;&gt;&lt;/a&gt;&lt;/div&gt;&#10;&lt;/div&gt;&#10;\">M36/6</a></span><a
         class=\"searchlink glyphicon glyphicon-search\" target=\"_blank\" rel=\"nofollow\"
         title=\"Search PANGAEA for other datasets related to 'M36/6'...\" aria-label=\"Search
-        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:%22M36%2F6%22\"></a><em
+        PANGAEA for other datasets related to 'M36/6'\" href=\"//www.pangaea.de/?q=campaign:label:M36%2F6\"></a><em
         class=\"unfarbe\"> * Basis: </em><span><a target=\"_blank\" href=\"https://en.wikipedia.org/wiki/RV_Meteor_(1986)\"
         class=\"popover-link\" data-title=\"&lt;span&gt;Basis: &lt;a target=&quot;_blank&quot;
         href=&quot;https://en.wikipedia.org/wiki/RV_Meteor_(1986)&quot;&gt;Meteor
@@ -534,8 +577,8 @@ http_interactions:
         aria-label=\"Search PANGAEA for other datasets related to 'CTD/Rosette'\"
         href=\"//www.pangaea.de/?q=method:%22CTD%2FRosette%22\"></a></div>\n<div class=\"metadata-expander\"><div
         class=\"expander-wrapper\"><a rel=\"nofollow\" href=\"//www.pangaea.de/nojs.php\"
-        data-format=\"metadata_hidden_events\" class=\"target-hide\"></a><span class=\"toggle-status\"></span></div>\n<div
-        class=\"metadata-expand-target\"></div>\n</div>\n</div>\n</div>\n</div>\n<div
+        data-format=\"metadata_hidden_events\" data-type=\"Event\" class=\"target-hide\"></a><span
+        class=\"toggle-status\"></span></div>\n<div class=\"metadata-expand-target\"></div>\n</div>\n</div>\n</div>\n</div>\n<div
         class=\"row\"><div class=\"col-lg-3 col-md-4 col-sm-24 col-xs-24\"><div class=\"title\">Parameter(s):</div>\n</div>\n<div
         class=\"col-lg-21 col-md-20 col-sm-24 col-xs-24\"><div class=\"descr\"><div
         class=\"table-responsive\"><table class=\"parametertable\"><tr><th class=\"colno\">#</th><th>Name</th><th>Short
@@ -902,8 +945,7 @@ http_interactions:
         class=\"colno\">12</span></td><td><span><a href=\"//www.pangaea.de/nojs.php\"
         class=\"popover-link\" data-title=\"&lt;span&gt;&lt;span class=&quot;text-termcolor1&quot;
         id=&quot;col11.ds12001578.param16497.term43792&quot;&gt;Density&lt;/span&gt;&lt;span&gt;,
-        &lt;/span&gt;&lt;span class=&quot;text-termcolor2&quot; id=&quot;col11.ds12001578.param16497.term1065064&quot;&gt;sigma&lt;/span&gt;&lt;span&gt;,
-        in situ&lt;/span&gt; [&lt;span class=&quot;text-termcolor1&quot;&gt;&lt;span
+        sigma, in situ&lt;/span&gt; [&lt;span class=&quot;text-termcolor1&quot;&gt;&lt;span
         class=&quot;unit&quot;&gt;kg/m&lt;sup&gt;3&lt;/sup&gt;&lt;/span&gt;&lt;/span&gt;]&lt;a
         class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
         rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
@@ -918,14 +960,7 @@ http_interactions:
         class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
         rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
         to 'Density'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
-        to 'Density'&quot; href=&quot;//www.pangaea.de/?q=relateduri:http:%2F%2Fqudt.org%2F1.1%2Fvocab%2Fquantity%23Density&quot;&gt;&lt;/a&gt;&lt;/li&gt;&#10;&lt;li
-        class=&quot;item-termcolor2&quot;&gt;&lt;span&gt;&lt;a target=&quot;_blank&quot;
-        href=&quot;https://www.marinespecies.org/aphia.php?p=taxdetails&amp;amp;id=602655&quot;&gt;Sigma&lt;/a&gt;&lt;/span&gt;
-        (&lt;code class=&quot;text-linkwrap&quot;&gt;urn:lsid:marinespecies.org:taxname:602655&lt;/code&gt;)&lt;a
-        class=&quot;searchlink glyphicon glyphicon-search&quot; target=&quot;_blank&quot;
-        rel=&quot;nofollow&quot; title=&quot;Search PANGAEA for other datasets related
-        to 'Sigma'...&quot; aria-label=&quot;Search PANGAEA for other datasets related
-        to 'Sigma'&quot; href=&quot;//www.pangaea.de/?q=relateduri:urn:lsid:marinespecies.org:taxname:602655&quot;&gt;&lt;/a&gt;&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;p
+        to 'Density'&quot; href=&quot;//www.pangaea.de/?q=relateduri:http:%2F%2Fqudt.org%2F1.1%2Fvocab%2Fquantity%23Density&quot;&gt;&lt;/a&gt;&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;p
         class=&quot;text-italic&quot;&gt;This is a beta feature. Please &lt;a href=&quot;//www.pangaea.de/contact/&quot;&gt;report&lt;/a&gt;
         any incorrect term assignments.&lt;/p&gt;&#10;&lt;/div&gt;&#10;\">Density,
         sigma, in situ</a></span><a class=\"searchlink glyphicon glyphicon-search\"
@@ -1151,13 +1186,13 @@ http_interactions:
         \             PANGAEA is certified by\r\n            </div>\r\n            \r\n
         \           <div>\r\n              <a href=\"//www.worlddatasystem.org/\"
         target=\"_blank\" title=\"World Data System\">\r\n                <img class=\"col-lg-6
-        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wds-block.png\"
+        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wds-block.png\"
         alt=\"World Data System\">\r\n              </a>\r\n              <a href=\"//www.wmo.int/\"
         target=\"_blank\" title=\"World Meteorological Organization\">\r\n                <img
-        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wmo-block.png\"
+        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wmo-block.png\"
         alt=\"World Meteorological Organization\">\r\n              </a>\r\n              <a
         href=\"//www.coretrustseal.org/\" target=\"_blank\" title=\"CoreTrustSeal\">\r\n
-        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-coretrustseal-block.png\"
+        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-coretrustseal-block.png\"
         alt=\"CoreTrustSeal\">\r\n              </a>\r\n            </div>\r\n          </div>\r\n
         \       </div>\r\n                \r\n        <div id=\"footer-menu-area\"
         class=\"col-lg-24 col-md-24 col-sm-24 col-xs-24\">\r\n          <div class=\"blindspalte
@@ -1176,5 +1211,5 @@ http_interactions:
         \               </li>\r\n              </ul>\r\n            </nav>\r\n            <div
         class=\"clearfix\"></div>\r\n          </div>\r\n        </div>\r\n      </div>\r\n
         \   </footer>\r\n  </div>\r\n</div>\r\n</body>\n</html>\n"
-  recorded_at: 2025-07-24 03:41:50
-recorded_with: VCR-vcr/2.0.0
+  recorded_at: 2027-01-02 06:52:20
+recorded_with: VCR-vcr/2.1.1.91

@@ -6,15 +6,16 @@ http_interactions:
     status: 200
     headers:
       status: 'HTTP/2 200 '
-      server: nginx/1.29.0
-      date: Thu, 24 Jul 2025 03:41:50 GMT
+      server: nginx/1.31.11
+      date: Sat, 02 Jan 2027 06:52:20 GMT
       content-type: text/html;charset=utf-8
-      x-powered-by: Jetty(12.0.23)
+      content-length: '7893'
+      x-powered-by: Jetty(12.1.16)
       vary: Origin, Cookie, Authorization, Accept, Accept-Encoding
-      set-cookie: pansessid=44c95a0e0c3a97dfa16a515b9d21322f; Path=/; Domain=.pangaea.de;
+      set-cookie: pansessid=b622ad725ae6d994b4f73f074ca9c4dd; Path=/; Domain=.pangaea.de;
         Secure; HttpOnly; SameSite=Lax
       cache-control: public
-      x-cid: 44c95a0e0c3a97dfa16a515b9d21322f
+      x-cid: b622ad725ae6d994b4f73f074ca9c4dd
       content-encoding: gzip
       link: <https://doi.org/10.1594/PANGAEA.860500>;rel="cite-as", <https://doi.pangaea.de/10.1594/PANGAEA.860500?format=metadata_panmd>;rel="describedby";type="application/vnd.pangaea.metadata+xml",
         <https://doi.pangaea.de/10.1594/PANGAEA.860500?format=metadata_jsonld>;rel="describedby";type="application/ld+json",
@@ -39,12 +40,12 @@ http_interactions:
       string: "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\n<meta charset=\"UTF-8\">\r\n<meta
         name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1,
         maximum-scale=1, user-scalable=no\">\r\n<link rel=\"stylesheet\" href=\"//fonts.googleapis.com/css?family=Open+Sans:400,600,400italic,700,700italic,600italic,300,300italic,800,800italic\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/css/bootstrap.min.css\">\n<link
-        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/css/pangaea.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/css/bootstrap.min.css\">\n<link
+        rel=\"stylesheet\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/css/pangaea.css\">\n<link
         rel=\"stylesheet\" href=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css\">\n<!--[if
         lte IE 9]>\r\n<style>#topics-pulldown-wrapper label:after { display:none;
-        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\">\r\n<link
-        rel=\"icon\" href=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/favicon.ico\"
+        }</style>\r\n<![endif]-->\r\n<link rel=\"shortcut icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\">\r\n<link
+        rel=\"icon\" href=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/favicon.ico\"
         type=\"image/vnd.microsoft.icon\">\r\n<link rel=\"image_src\" type=\"image/png\"
         href=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<meta
         property=\"og:image\" content=\"https://www.pangaea.de/assets/social-icons/pangaea-share.png\">\r\n<script
@@ -52,9 +53,9 @@ http_interactions:
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.0/jquery.matchHeight-min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/jquery.appear/0.4.1/jquery.appear.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/bootstrap-24col/js/bootstrap.min.js\"></script>\n<script
         type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js\"></script>\n<script
-        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/js/datacombo-min.js\"></script>\n<title>Bartsch,
+        type=\"text/javascript\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/js/datacombo-min.js\"></script>\n<title>Bartsch,
         A et al. (2008): Permanent open water surfaces in central Siberia from ENVISAT
         ASAR wide swath data 2003/2004, link to shapefile</title>\n<meta name=\"title\"
         content=\"Permanent open water surfaces in central Siberia from ENVISAT ASAR
@@ -121,7 +122,7 @@ http_interactions:
         href=\"https://schema.org/Dataset\">\n<link rel=\"type\" href=\"https://schema.org/AboutPage\">\n<link
         rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.860500?format=linkset\"
         type=\"application/linkset\">\n<link rel=\"linkset\" href=\"https://doi.pangaea.de/10.1594/PANGAEA.860500?format=linkset_json\"
-        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@context\":\"http://schema.org/\",\"@id\":\"https://doi.org/10.1594/PANGAEA.860500\",\"@type\":\"Dataset\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.860500\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.860500\",\"creator\":[{\"@id\":\"https://orcid.org/0000-0002-3737-7931\",\"@type\":\"Person\",\"name\":\"Annett
+        type=\"application/linkset+json\">\n<script type=\"application/ld+json\">{\"@type\":\"Dataset\",\"@context\":{\"@language\":\"en\",\"@vocab\":\"https://schema.org/\",\"column\":\"cr:column\",\"conformsTo\":\"dct:conformsTo\",\"cr\":\"http://mlcommons.org/croissant/\",\"dataType\":{\"@id\":\"cr:dataType\",\"@type\":\"@vocab\"},\"dct\":\"http://purl.org/dc/terms/\",\"extract\":\"cr:extract\",\"field\":\"cr:field\",\"fileProperty\":\"cr:fileProperty\",\"fileObject\":\"cr:fileObject\",\"format\":\"cr:format\",\"includes\":\"cr:includes\",\"recordSet\":\"cr:recordSet\",\"sc\":\"https://schema.org/\",\"separator\":\"cr:separator\",\"source\":\"cr:source\",\"transform\":\"cr:transform\"},\"conformsTo\":\"http://mlcommons.org/croissant/1.0\",\"identifier\":\"https://doi.org/10.1594/PANGAEA.860500\",\"url\":\"https://doi.pangaea.de/10.1594/PANGAEA.860500\",\"creator\":[{\"@id\":\"https://orcid.org/0000-0002-3737-7931\",\"@type\":\"Person\",\"name\":\"Annett
         Bartsch\",\"familyName\":\"Bartsch\",\"givenName\":\"Annett\",\"identifier\":\"https://orcid.org/0000-0002-3737-7931\",\"email\":\"annett.bartsch@bgeos.com\"},{\"@type\":\"Person\",\"name\":\"Carsten
         Pathe\",\"familyName\":\"Pathe\",\"givenName\":\"Carsten\"},{\"@id\":\"https://orcid.org/0000-0001-7704-6857\",\"@type\":\"Person\",\"name\":\"Wolfgang
         Wagner\",\"familyName\":\"Wagner\",\"givenName\":\"Wolfgang\",\"identifier\":\"https://orcid.org/0000-0001-7704-6857\",\"url\":\"http://www.ipf.tuwien.ac.at/index.php/staff/58-wagner-wolfgang.html\",\"email\":\"ww@ipf.tuwien.ac.at\"},{\"@type\":\"Person\",\"name\":\"Klaus
@@ -190,7 +191,7 @@ http_interactions:
         swath data with special emphasis on the estimation of methane fluxes from
         tundra wetlands\",\"datePublished\":\"2008\",\"pagination\":\"89-100\",\"isPartOf\":{\"@type\":[\"Periodical\",\"PublicationVolume\"],\"volumeNumber\":\"39(2)\",\"name\":\"Hydrology
         Research\"},\"additionalType\":\"journal article\"}},\"spatialCoverage\":{\"@type\":\"Place\",\"geo\":{\"@type\":\"GeoShape\",\"box\":\"51.7669
-        88.4039 75.1783 92.2825\"}},\"size\":{\"@type\":\"QuantitativeValue\",\"value\":4.0,\"unitText\":\"MBytes\"},\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":\"DataDownload\",\"contentUrl\":\"https://store.pangaea.de/Publications/Bartsch-etal_2008/open_water_central_siberia_ASAR_WS_2003.zip\",\"encodingFormat\":\"application/zip\"}]}</script>\n<script
+        88.4039 75.1783 92.2825\"}},\"size\":{\"@type\":\"QuantitativeValue\",\"value\":4.0,\"unitText\":\"MBytes\"},\"license\":\"https://creativecommons.org/licenses/by/3.0/\",\"conditionsOfAccess\":\"unrestricted\",\"isAccessibleForFree\":true,\"inLanguage\":\"en\",\"distribution\":[{\"@type\":[\"cr:FileObject\",\"DataDownload\"],\"contentUrl\":\"https://store.pangaea.de/Publications/Bartsch-etal_2008/open_water_central_siberia_ASAR_WS_2003.zip\",\"encodingFormat\":\"application/zip\"}]}</script>\n<script
         type=\"text/javascript\">/*<![CDATA[*/\r\nvar _paq=window._paq=window._paq||[];(function(){\r\nvar
         u=\"https://analytics.pangaea.de/\";_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setCookieDomain','pangaea.de']);_paq.push(['setDomains',['pangaea.de','www.pangaea.de','doi.pangaea.de']]);_paq.push(['setSiteId',1]);\r\n_paq.push(['enableLinkTracking']);_paq.push(['setDownloadClasses',['dl-link']]);_paq.push(['setDownloadExtensions',[]]);_paq.push(['setIgnoreClasses',['notrack']]);_paq.push(['trackPageView']);\r\nvar
         d=document,g=d.createElement('script'),s=d.getElementsByTagName('script')[0];g.async=true;g.src=u+'matomo.js';s.parentNode.insertBefore(g,s);\r\n})();\r\n/*]]>*/</script>\r\n</head>\r\n<body
@@ -209,7 +210,7 @@ http_interactions:
         \       \r\n        <div id=\"header-logo-block\" class=\"header-block col-lg-3
         col-md-4 col-sm-4 col-xs-8\">\r\n          <div id=\"pangaea-logo\">\r\n            <a
         title=\"PANGAEA home\" href=\"//www.pangaea.de/\" class=\"home-link\"><img
-        src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/layout-images/pangaea-logo.png\"
+        src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/layout-images/pangaea-logo.png\"
         alt=\"PANGAEA home\"></a>\r\n          </div>\r\n        </div>\r\n        \r\n
         \       <div id=\"header-mid-block\" class=\"header-block col-lg-12 col-md-9
         col-sm-20 col-xs-16\">\r\n          <div id=\"pangaea-logo-headline\">\r\n
@@ -265,9 +266,9 @@ http_interactions:
         ENVISAT ASAR wide swath data 2003/2004, link to shapefile [dataset]. <em>PANGAEA</em>,
         <a id=\"citation-doi-link\" rel=\"nofollow bookmark\" href=\"https://doi.org/10.1594/PANGAEA.860500\"
         data-pubstatus=\"4\" class=\"text-linkwrap popover-link doi-link\">https://doi.org/10.1594/PANGAEA.860500</a>,<hr
-        class=\"spacer\" aria-hidden=\"true\" />\n<em>Supplement to:</em> Bartsch,
-        A et al. (2008): Detection of permanent open water surfaces in central Siberia
-        with ENVISAT ASAR wide swath data with special emphasis on the estimation
+        class=\"spacer\" aria-hidden=\"true\" />\n<em>Supplement to:</em> <strong>Bartsch,
+        A et al. (2008):</strong> Detection of permanent open water surfaces in central
+        Siberia with ENVISAT ASAR wide swath data with special emphasis on the estimation
         of methane fluxes from tundra wetlands. <em>Hydrology Research</em>, <strong>39(2)</strong>,
         89-100, <a class=\"text-linkwrap doi-link\" href=\"https://doi.org/10.2166/nh.2008.041\"
         target=\"_blank\">https://doi.org/10.2166/nh.2008.041</a></h1>\n<p class=\"howtocite\"><small><span
@@ -467,13 +468,13 @@ http_interactions:
         \             PANGAEA is certified by\r\n            </div>\r\n            \r\n
         \           <div>\r\n              <a href=\"//www.worlddatasystem.org/\"
         target=\"_blank\" title=\"World Data System\">\r\n                <img class=\"col-lg-6
-        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wds-block.png\"
+        col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wds-block.png\"
         alt=\"World Data System\">\r\n              </a>\r\n              <a href=\"//www.wmo.int/\"
         target=\"_blank\" title=\"World Meteorological Organization\">\r\n                <img
-        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-wmo-block.png\"
+        class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-wmo-block.png\"
         alt=\"World Meteorological Organization\">\r\n              </a>\r\n              <a
         href=\"//www.coretrustseal.org/\" target=\"_blank\" title=\"CoreTrustSeal\">\r\n
-        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.6b7105a5fd061af46552d8c6ee53c11c/logos/logo-coretrustseal-block.png\"
+        \               <img class=\"col-lg-6 col-md-6 col-sm-6 col-xs-6\" src=\"//www.pangaea.de/assets/v.2821205aca145ba748c22f5bce847e5f/logos/logo-coretrustseal-block.png\"
         alt=\"CoreTrustSeal\">\r\n              </a>\r\n            </div>\r\n          </div>\r\n
         \       </div>\r\n                \r\n        <div id=\"footer-menu-area\"
         class=\"col-lg-24 col-md-24 col-sm-24 col-xs-24\">\r\n          <div class=\"blindspalte
@@ -492,5 +493,5 @@ http_interactions:
         \               </li>\r\n              </ul>\r\n            </nav>\r\n            <div
         class=\"clearfix\"></div>\r\n          </div>\r\n        </div>\r\n      </div>\r\n
         \   </footer>\r\n  </div>\r\n</div>\r\n</body>\n</html>\n"
-  recorded_at: 2025-07-24 03:41:50
-recorded_with: VCR-vcr/2.0.0
+  recorded_at: 2027-01-02 06:52:20
+recorded_with: VCR-vcr/2.1.1.91
