@@ -4,7 +4,7 @@ Description: Tools to interact with the 'Pangaea' Database
     (<https://www.pangaea.de>), including functions for searching for data,
     fetching 'datasets' by 'dataset' 'ID', and working with the 'Pangaea'
     'OAI-PMH' service.
-Version: 1.1.0
+Version: 1.1.1.91
 Authors@R: c(person("Scott", "Chamberlain",
 		email = "myrmecocystus@gmail.com", role = c("aut","cre"),
         comment = c(ORCID="0000-0003-1444-9135")),
@@ -33,7 +33,7 @@ Suggests:
     testthat,
     vcr (>= 2.0.0),
     markdown
-RoxygenNote: 7.3.2
 X-schema.org-applicationCategory: Biodiversity
 X-schema.org-keywords: Pangaea, environmental science, earth science, archive, paleontology, ecology, chemistry, atmosphere
 X-schema.org-isPartOf: https://ropensci.org
+Config/roxygen2/version: 8.1.2
